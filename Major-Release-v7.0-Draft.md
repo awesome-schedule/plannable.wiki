@@ -3,7 +3,7 @@
 2. Sort by similarity: Find the schedule most similar to another schedule
 3. Release notes modal: A popup showing the release notes of a new version
 4. Hoosmyprofessor integration: Now you can store your profiles on Hoosmyprofessor
-5. Course id dropdown: The original `14235+6` style id is now changed to a dropdown, showing all ids
+5. Course ID dropdown: The original `14235+6` style IDs are now changed to dropdowns, showing all IDs
 
 ## Optimizations
 1. Schedule generation speed: Up to 40% faster*
