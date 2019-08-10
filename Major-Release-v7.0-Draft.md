@@ -1,14 +1,18 @@
 ## New Features
-1. Weekend support: You can add events and have classes on weekends
-2. Sort by similarity: Find the schedule most similar to another schedule
-3. Release notes modal: A popup showing the release notes of a new version
-4. Hoosmyprofessor integration: Now you can store your profiles on Hoosmyprofessor
-5. Course ID dropdown: The original `14235+6` style IDs are now changed to dropdowns, showing all IDs
+- Weekend support: You can add events and have classes on weekends. Uncheck "Show Weekends" in settings to display only weekdays.
+- Sort by similarity: Find the schedule most similar to another schedule. To access this function:
+    - Load your target schedule and click "compare"
+    - Go to "compare" tab and select this schedule as "preferred"
+    - Go to "filter" tab and select "similarity"
+    - This process would be simplified in future releases
+- Release notes modal: A popup showing the release notes of a new version
+- Hoosmyprofessor integration: Now you can store your profiles on Hoosmyprofessor
+- Course ID dropdown: The original `14235+6` style IDs are now changed to dropdowns, showing all IDs
 
 ## Optimizations
-1. Schedule generation speed: Up to 60% faster*
-2. Memory usage: Up to 80% less memory usage*
-3. URL sharing: Up to 90% shorter
+- Schedule generation speed: Up to 60% faster*
+- Memory usage: Up to 80% less memory usage*
+- URL sharing: Up to 90% shorter
 
 
 *Tested on Google Chrome v75, with 200,000 schedules generated.
