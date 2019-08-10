@@ -4,7 +4,7 @@
     - Load your target schedule and click "compare"
     - Go to "compare" tab and select this schedule as "preferred"
     - Go to "filter" tab and select "similarity"
-    - This process would be simplified in future releases
+    - This process will be simplified in future releases
 - Release notes modal: A popup showing the release notes of a new version
 - Hoosmyprofessor integration: Now you can store your profiles on Hoosmyprofessor
 - Course ID dropdown: The original `14235+6` style IDs are now changed to dropdowns, showing all IDs
