@@ -6,8 +6,8 @@
 5. Course ID dropdown: The original `14235+6` style IDs are now changed to dropdowns, showing all IDs
 
 ## Optimizations
-1. Schedule generation speed: Up to 40% faster*
-2. Memory usage: Up to 60% less memory usage*
+1. Schedule generation speed: Up to 60% faster*
+2. Memory usage: Up to 80% less memory usage*
 3. URL sharing: Up to 90% shorter
 
 
