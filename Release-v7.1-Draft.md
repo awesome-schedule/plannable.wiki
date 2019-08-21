@@ -1,4 +1,8 @@
 ## Release v7.1: Internal Refactoring
+### New Features
+1. Waitlist number is available on section/course modal.
+2. Events will be highlighted on mouse hover.
+3. Events now can be copied.
 ### Optimizations
 1. Algorithm bootstrapping time is reduced by 60%, resulting from the optimization of string-similarity.
 ### Internal changes
