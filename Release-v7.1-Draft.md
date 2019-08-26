@@ -8,6 +8,7 @@
 ### Optimizations
 1. Algorithm bootstrapping time is reduced by 60%, resulting from the optimization of string-similarity.
 2. Blocks sorting (in ScheduleEvaluator) is 25% faster with the use of a compact Int32Array for storing the time arrays for each section. 
+3. Schedule render engine is optimized to better deal with some extreme cases.
 ### Internal changes
 1. IndexedDB is used in place of LocalStorage for catalog data. With its larger capacity, multiple semesters' data can be stored at the same time. 
 2. The `All` property of Schedule instances now stores sections ids rather than section indices.
@@ -15,3 +16,4 @@
 4. Vuetify is removed to reduce code bundle size and style conflicts. Components are replaced with their Bootstrap counterparts or hand-crafted Vue components.
 5. Documentation update.
 6. String-similarity is no-longer listed as a package. Its source code is optimized and directly integrated.
+7. TSLint is not used anymore. TypeScript code linting is achieved with ESLint.
