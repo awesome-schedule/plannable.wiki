@@ -8,7 +8,7 @@
 ### Optimizations
 1. Algorithm bootstrapping time is reduced by 60%, resulting from the optimization of string-similarity.
 2. Blocks sorting (in ScheduleEvaluator) is 25% faster with the use of a compact Int32Array for storing the time arrays for each section. 
-3. Schedule render engine is optimized to better deal with some extreme cases.
+3. Schedule render engine is optimized to better deal with some extreme cases. It is also significantly faster now.
 ### Internal changes
 1. IndexedDB is used in place of LocalStorage for catalog data. With its larger capacity, multiple semesters' data can be stored at the same time. 
 2. The `All` property of Schedule instances now stores sections ids rather than section indices.
