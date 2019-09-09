@@ -3,12 +3,15 @@
 1. Waitlist number is available on section/course modal.
 2. Events will be highlighted on mouse hover.
 3. Add a button for copying an existing event to a new event.
+4. You can now change the width of the schedule grid.
 ### Changes
 1. Events with overlapping time can now co-exist
 ### Optimizations
 1. Algorithm bootstrapping time is reduced by 60%, resulting from the optimization of string-similarity.
 2. Blocks sorting (in ScheduleEvaluator) is 25% faster with the use of a compact Int32Array for storing the time arrays for each section. 
 3. Schedule render engine is optimized to better deal with some extreme cases. It is also significantly faster now.
+### Note
+1. The URLs created (for sharing profiles) prior to this version are **incompatible** to this version. The compatibility of URLs will also not be ensured in the future versions. If you want backward compatibility, please use the Export to JSON function instead. 
 ### Internal changes
 1. IndexedDB is used in place of LocalStorage for catalog data. With its larger capacity, multiple semesters' data can be stored at the same time. 
 2. The `All` property of Schedule instances now stores sections ids rather than section indices.
