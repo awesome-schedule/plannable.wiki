@@ -3,7 +3,8 @@
 1. Waitlist number is available on section/course modal.
 2. Events will be highlighted on mouse hover.
 3. Add a button for copying an existing event to a new event.
-4. You can now change the width of the schedule grid.
+4. The width of the schedule grid can be changed.
+5. The weight of each sort option in combined mode can be customized.
 ### Changes
 1. Events with overlapping time can now co-exist
 ### Optimizations
