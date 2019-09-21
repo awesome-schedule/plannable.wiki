@@ -11,3 +11,6 @@
 
 ### Internal changes
 - Update dependencies
+
+### Note
+- The URLs created (for sharing profiles) prior to this version are incompatible to this version. The compatibility of URLs will also not be ensured in future versions. If you want backward compatibility, please use the Export to JSON function instead.
